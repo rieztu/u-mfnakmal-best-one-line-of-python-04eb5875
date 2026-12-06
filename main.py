@@ -1,2 +1,2 @@
-words = sorted(set(open(0).read().split()), key=len)
-print(" ".join(words[-3:]))
+import sys
+print(' '.join(sorted(dict.fromkeys(sys.stdin.read().split()), key=len)[-3:]))

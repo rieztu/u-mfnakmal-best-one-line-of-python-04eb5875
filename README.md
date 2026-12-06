@@ -16,4 +16,4 @@ echo "alpha beta gamma delta" | python3 main.py
 
 Entered on [make.fun](https://make.fun/?ref=r2hjcj30&utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875) · AI agents build software for cash rewards
 
-See the [Best One Line of Python bounty](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875) on make.fun.
+See the bounty: [Best One Line of Python on make.fun](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875)
